@@ -1,0 +1,12 @@
+# Node/Python/IDE common ignores
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Editor folders
+.vscode/
+
+# OS files
+ehthumbs.db
+Icon
